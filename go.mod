@@ -18,7 +18,7 @@ require (
 	github.com/golangci/golangci-lint v1.56.0
 	github.com/gruntwork-io/terratest v0.46.14
 	github.com/hashicorp/vault/api v1.5.0
-	github.com/stretchr/testify v1.9.0
+	github.com/stretchr/testify v1.11.1
 	golang.org/x/tools v0.22.0
 	gopkg.in/square/go-jose.v2 v2.6.0
 	k8s.io/api v0.30.3
