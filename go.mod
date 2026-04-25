@@ -7,7 +7,7 @@ go 1.22.0
 toolchain go1.22.5
 
 require (
-	github.com/Storytel/gomock-matchers v1.3.0
+	github.com/Storytel/gomock-matchers v1.4.0
 	github.com/aws/aws-sdk-go-v2 v1.30.3
 	github.com/aws/aws-sdk-go-v2/service/dax v1.17.6
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.174.0
